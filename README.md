@@ -39,6 +39,7 @@ RANSAC 每次从 3 个点拟合二维仿射变换，以两轴残差判内点并�
 │   │   ├── geometry.py      计算相机标点与图像边界的几何关系
 │   │   ├── calibration.py   拟合并保存分机位标定结果
 │   │   ├── instructions.py  生成供录制负责人领取的已核验指令
+│   │   ├── survey.py        从可测点中领取全场唯一补测地标，并把晚到读数归还原靶
 │   │   ├── tasks.py         为 worker 注册本项目的异步任务
 │   │   └── seed.py          准备业务演示数据
 │   ├── migrations/          按编号执行的 PostgreSQL 迁移，覆盖答辩分室、相机标定和录制许可
